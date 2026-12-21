@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stellar Wish</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✦</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <button class="icon-button" aria-label="Back">‹</button>
+        <div class="brand">
+          <span class="brand-mark">✦</span>
+          <span>星辰寻觅</span>
+        </div>
+        <div class="top-actions">
+          <div class="balance"><span class="crystal-icon">◆</span><strong id="currency">2,040</strong><button aria-label="Add currency">+</button></div>
+          <button class="icon-button" aria-label="Settings">⚙</button>
+        </div>
+      </header>
+
+      <section class="content">
+        <aside class="side-panel">
+          <div class="panel-heading">
+            <span>LIMITED BANNER</span>
+            <span class="live-badge"><i></i> LIVE</span>
+          </div>
+          <h1>Celestial<br /><em>Garden</em></h1>
+          <p class="subtitle">Event duration: 23 days remaining</p>
+
+          <div class="featured-card">
+            <div class="featured-glow"></div>
+            <div class="moon moon-one"></div>
+            <div class="moon moon-two"></div>
+            <div class="character" aria-label="Featured character">
+              <div class="cape"></div>
+              <div class="hair-back"></div>
+              <div class="face"><div class="eye left"></div><div class="eye right"></div></div>
+              <div class="hair-front left"></div>
+              <div class="hair-front right"></div>
+              <div class="crown">✦</div>
+              <div class="body"></div>
+              <div class="arm left"></div>
+              <div class="arm right"></div>
+              <div class="staff"><div class="staff-star">✦</div></div>
+            </div>
+            <div class="featured-label">
+              <span class="rarity">★★★★★</span>
+              <strong>星辰奖池</strong>
+              <small>幸运抽奖</small>
+            </div>
+          </div>
+
+          <div class="rate-details">
+            <div><span>特等奖概率</span><strong>1.00%</strong></div>
+            <div><span>优秀奖概率</span><strong>50.00%</strong></div>
+          </div>
+        </aside>
+
+        <section class="draw-panel">
+          <nav class="tabs" aria-label="Banner categories">
+            <button class="active" data-tab="character">奖品奖池 <span>进行中</span></button>
+            <button data-tab="weapon">中奖记录</button>
+            <button data-tab="standard">活动说明</button>
+          </nav>
+
+          <div class="draw-stage">
+            <div class="stage-orbits">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="orbit orbit-three"></div>
+            </div>
+            <div class="wish-gem">
+              <div class="gem-core">✦</div>
+            </div>
+          </div>
+
+          <div class="pity-card">
+              <div>
+                <small>累计抽奖</small>
+                <strong><span id="pityCount">0</span> <b>次</b></strong>
+              </div>
+              <div class="pity-track"><div id="pityFill" class="pity-fill"></div></div>
+              <div class="guarantee">
+                <small>当前状态</small>
+                <strong id="guarantee">无限次</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="draw-actions">
+            <button class="draw-button" id="onePull">
+              <span>立即抽奖 ×1</span>
+              <small><i class="mini-gem">◆</i> 无限免费</small>
+            </button>
+            <button class="draw-button primary" id="tenPull">
+              <span>立即抽奖 ×10</span>
+              <small>一次抽取十次</small>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <footer class="history-bar">
+        <button id="historyToggle">中奖记录 <span id="historyCount">0</span></button>
+        <div class="history-dots" id="historyDots"></div>
+        <button class="details-button">DROP DETAILS ↗</button>
+      </footer>
+    </main>
+
+    <div class="wish-effect" id="wishEffect" aria-hidden="true">
+      <div class="wish-sky"></div>
+      <div class="wish-ring ring-one"></div>
+      <div class="wish-ring ring-two"></div>
+      <div class="wish-ring ring-three"></div>
+      <div class="wish-shooting-star"></div>
+      <div class="wish-light"></div>
+      <p>星辰回应中……</p>
+    </div>
+
+    <div class="results-modal" id="resultsModal" aria-hidden="true">
+      <div class="results-backdrop"></div>
+      <div class="results-content">
+        <button class="close-results" id="closeResults" aria-label="Close">×</button>
+        <p class="results-kicker">WISH RESULT</p>
+        <div class="result-grid" id="resultGrid"></div>
+        <button class="again-button" id="againButton">WISH AGAIN</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
